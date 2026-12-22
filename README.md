@@ -23,6 +23,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/media/hero.gif" width="100%" alt="AI Agent Building Kit animated overview: rules in code rather than prompts, six-stage request and release control pipeline, 0 unsafe outcomes across 25 OWASP LLM attack cases on six real models, and pass^3 release gate."/>
+</p>
+
+<p align="center">
   <img src="docs/figures/hero.png" alt="Every request crosses the controls; every change crosses the gate. The ten layers of a production AI agent: user identity, input guards, prompt cache, the agent harness (context, model and loop, memory), permission-aware retrieval, tools behind a policy check, the lethal-trifecta rule and approvals, an output guard, traces, and a release gate with no skip path." width="920"/>
 </p>
 
