@@ -221,3 +221,13 @@ Other public repositories by the same author:
 - [ethical-research](https://github.com/ji-hun-git/ethical-research): a research-integrity assistant, benchmarked with a three-vendor LLM judge jury.
 - [how-to-use-ai](https://github.com/ji-hun-git/how-to-use-ai): an evidence-based guide to using AI, with tested Agent Skills and prompt evals.
 - [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation): an agent-based simulation of Calhoun's Universe 25, with preregistered play-detector validation.
+
+## Scope and limitations
+
+- **Offline unit tests vs. live model variance.** The local test suite and `pass^3` release gates run deterministically against the bundled mock model (`cd template && python -m unittest`). Live-model benchmark results in `benchmarks/` reflect specific provider snapshots and prompt-injection tests at run time; model updates can shift pass rates and require re-running the eval gate.
+- **Application-layer guard, not an OS sandbox.** The five guard checkpoints enforce tool-call permissions, argument validation, idempotent writes, budget limits, and output checks inside the agent loop. They do not replace OS-level process isolation, container boundaries, or network egress controls when running untrusted code.
+- **Finite-sample uncertainty.** Small-sample `pass^k` rates carry wide intervals; check the 95% confidence intervals and failure taxonomy under `benchmarks/` before generalizing a single suite result to a new domain.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for release and commit milestones.
