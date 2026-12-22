@@ -128,3 +128,9 @@ python scripts/make_figures.py
 ```
 
 Results: [`results/`](results/), run on 2026-10-29 with template code `2cfbc4033f3f` (`python scripts/benchmark.py hash` prints your checkout's). The guard, tool-loop and eval-gate hardening of 2026-11-25 came after this run, and from then on the unsafe count also includes harm found in regression cases (a write that ran twice) and approval prompts that leak; re-run before comparing new results with these. Model ids change; check [`../sota`](../sota) for current ones.
+
+## Confidence intervals
+
+The 95% confidence intervals (Wilson score and Clopper-Pearson exact) for the pass^k, trial and unsafe-outcome counts
+above are in [confidence-intervals.md](confidence-intervals.md), with the command that recomputes them from
+[`results/`](results/): `python scripts/benchmark_ci.py`.
