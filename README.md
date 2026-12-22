@@ -26,6 +26,12 @@
   <img src="docs/figures/hero.png" alt="Every request crosses the controls; every change crosses the gate. The ten layers of a production AI agent: user identity, input guards, prompt cache, the agent harness (context, model and loop, memory), permission-aware retrieval, tools behind a policy check, the lethal-trifecta rule and approvals, an output guard, traces, and a release gate with no skip path." width="920"/>
 </p>
 
+<p align="center">
+  <img src="docs/media/demo.gif" width="100%" alt="Terminal recording of the template HR agent: it answers a leave question from the policy with a citation, declines questions the policy does not cover, asks before filing a leave request, declines to post when untrusted content is involved, strips an image from a retrieved document, and then the release gates run three trials per case and print GATE PASSED."/>
+</p>
+
+<p align="center"><sub>Recorded terminal run: the template's HR agent in conversation, then its release gates (<code>pass^3</code>) ending in <code>GATE PASSED</code>.</sub></p>
+
 Most company AI starts as an API wrapper and becomes an agent one production incident at a time: it calls itself ChatGPT, invents the leave policy, tells an intern the CEO's salary, follows instructions hidden in a document, runs up the bill, fails in ways nobody can explain, and then regresses because someone edited the prompt and skipped the evals. This repo is the short path past all of that, written down once, with sources, code and tests.
 
 Author: **Jihun Chae** (KAIST GSCT), [chaejihun@kaist.ac.kr](mailto:chaejihun@kaist.ac.kr), [ji-hun-git.github.io](https://ji-hun-git.github.io/). Verified **2026-10-29**.
