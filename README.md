@@ -202,3 +202,12 @@ Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Report a way 
   note         = {Ontology, build guide, agent template, benchmark, Agent Skill and state-of-the-art list. Verified 2026-10-29.}
 }
 ```
+
+## Related repositories
+
+Other public repositories by the same author:
+
+- [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat): a local scanner and guard for repositories, skills, MCP servers and packages that AI agents open, with held-out evaluations and exact confidence intervals.
+- [ethical-research](https://github.com/ji-hun-git/ethical-research): a research-integrity assistant, benchmarked with a three-vendor LLM judge jury.
+- [how-to-use-ai](https://github.com/ji-hun-git/how-to-use-ai): an evidence-based guide to using AI, with tested Agent Skills and prompt evals.
+- [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation): an agent-based simulation of Calhoun's Universe 25, with preregistered play-detector validation.
